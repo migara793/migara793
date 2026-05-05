@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there! 👋 I'm Migara
 
-<!--
-**migara793/migara793** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+### AI Engineer & Cloud Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 💻 Languages Used
+
+| Language | Percentage |
+|----------|-----------|
+| Python | **45%** |
+| YAML | **18%** |
+| Go | **15%** |
+| Shell | **12%** |
+| SQL | **10%** |
+
+---
+
+<div align="center">
+
+[GitHub](https://github.com/migara793)
+
+</div>
